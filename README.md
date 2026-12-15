@@ -1,6 +1,6 @@
 # Positivity of solutions to the thin-film equation for $n \geq \frac{87}{38}$
 
-This repository contains the verification code and date for the computer-assisted verification steps in the proof of $n$-admissibility for an entropy. The preprint is "Positivity of solutions to the thin-film equation for $n \geq \frac{87}{38}$" by Bastian Hilder and Jonas Jansen. The preprint can be found at [??](??).
+This repository contains the verification code and date for the computer-assisted verification steps in the proof of $n$-admissibility for an entropy. The preprint is "Positivity of solutions to the thin-film equation for $n \geq \frac{87}{38}$" by Bastian Hilder and Jonas Jansen. The preprint can be found at [https://arxiv.org/abs/2612.22845](https://arxiv.org/abs/2612.22845).
 
 ### Abstract
 
