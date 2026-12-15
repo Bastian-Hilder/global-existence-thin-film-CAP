@@ -1,0 +1,2399 @@
+{
+  "coefficients": [
+    {
+      "group": "b",
+      "higher_indices": [],
+      "powers": [
+        0,
+        0,
+        2
+      ],
+      "value": "70639971/500000000"
+    },
+    {
+      "group": "b",
+      "higher_indices": [],
+      "powers": [
+        0,
+        0,
+        4
+      ],
+      "value": "77848439/200000000"
+    },
+    {
+      "group": "b",
+      "higher_indices": [],
+      "powers": [
+        0,
+        0,
+        6
+      ],
+      "value": "-576709129/1000000000"
+    },
+    {
+      "group": "b",
+      "higher_indices": [],
+      "powers": [
+        0,
+        1,
+        2
+      ],
+      "value": "-5538985613/1000000000"
+    },
+    {
+      "group": "b",
+      "higher_indices": [],
+      "powers": [
+        0,
+        1,
+        4
+      ],
+      "value": "-1396360491/1000000000"
+    },
+    {
+      "group": "b",
+      "higher_indices": [],
+      "powers": [
+        0,
+        1,
+        6
+      ],
+      "value": "156359919/200000000"
+    },
+    {
+      "group": "b",
+      "higher_indices": [],
+      "powers": [
+        0,
+        2,
+        2
+      ],
+      "value": "-3122529137/1000000000"
+    },
+    {
+      "group": "b",
+      "higher_indices": [],
+      "powers": [
+        0,
+        2,
+        4
+      ],
+      "value": "1478926749/1000000000"
+    },
+    {
+      "group": "b",
+      "higher_indices": [],
+      "powers": [
+        0,
+        3,
+        2
+      ],
+      "value": "8050329/15625000"
+    },
+    {
+      "group": "b",
+      "higher_indices": [],
+      "powers": [
+        0,
+        3,
+        4
+      ],
+      "value": "-5081479/8000000"
+    },
+    {
+      "group": "b",
+      "higher_indices": [],
+      "powers": [
+        0,
+        4,
+        0
+      ],
+      "value": "100029612563/12000000000"
+    },
+    {
+      "group": "b",
+      "higher_indices": [],
+      "powers": [
+        0,
+        4,
+        2
+      ],
+      "value": "991912093/1000000000"
+    },
+    {
+      "group": "b",
+      "higher_indices": [],
+      "powers": [
+        0,
+        5,
+        2
+      ],
+      "value": "709463799/1000000000"
+    },
+    {
+      "group": "b",
+      "higher_indices": [],
+      "powers": [
+        1,
+        0,
+        3
+      ],
+      "value": "-4209825617/1000000000"
+    },
+    {
+      "group": "b",
+      "higher_indices": [],
+      "powers": [
+        1,
+        0,
+        5
+      ],
+      "value": "461257029/1000000000"
+    },
+    {
+      "group": "b",
+      "higher_indices": [],
+      "powers": [
+        1,
+        1,
+        3
+      ],
+      "value": "-41186537/500000000"
+    },
+    {
+      "group": "b",
+      "higher_indices": [],
+      "powers": [
+        1,
+        2,
+        3
+      ],
+      "value": "460936893/200000000"
+    },
+    {
+      "group": "b",
+      "higher_indices": [],
+      "powers": [
+        1,
+        3,
+        3
+      ],
+      "value": "-287553803/500000000"
+    },
+    {
+      "group": "b",
+      "higher_indices": [],
+      "powers": [
+        2,
+        0,
+        2
+      ],
+      "value": "-1032048001/100000000"
+    },
+    {
+      "group": "b",
+      "higher_indices": [],
+      "powers": [
+        2,
+        0,
+        4
+      ],
+      "value": "693196297/1000000000"
+    },
+    {
+      "group": "b",
+      "higher_indices": [],
+      "powers": [
+        2,
+        1,
+        2
+      ],
+      "value": "2824957483/500000000"
+    },
+    {
+      "group": "b",
+      "higher_indices": [],
+      "powers": [
+        2,
+        2,
+        2
+      ],
+      "value": "1273163501/1000000000"
+    },
+    {
+      "group": "b",
+      "higher_indices": [],
+      "powers": [
+        2,
+        3,
+        0
+      ],
+      "value": "-100029612563/6000000000"
+    },
+    {
+      "group": "b",
+      "higher_indices": [],
+      "powers": [
+        2,
+        3,
+        2
+      ],
+      "value": "-898133491/1000000000"
+    },
+    {
+      "group": "b",
+      "higher_indices": [],
+      "powers": [
+        3,
+        0,
+        3
+      ],
+      "value": "15114427/7812500"
+    },
+    {
+      "group": "b",
+      "higher_indices": [],
+      "powers": [
+        3,
+        1,
+        3
+      ],
+      "value": "-1162573397/500000000"
+    },
+    {
+      "group": "b",
+      "higher_indices": [],
+      "powers": [
+        4,
+        0,
+        2
+      ],
+      "value": "-421325773/1000000000"
+    },
+    {
+      "group": "b",
+      "higher_indices": [],
+      "powers": [
+        4,
+        1,
+        2
+      ],
+      "value": "-1417161429/500000000"
+    },
+    {
+      "group": "b",
+      "higher_indices": [],
+      "powers": [
+        4,
+        2,
+        0
+      ],
+      "value": "100029612563/8000000000"
+    },
+    {
+      "group": "b",
+      "higher_indices": [],
+      "powers": [
+        6,
+        1,
+        0
+      ],
+      "value": "-100029612563/24000000000"
+    },
+    {
+      "group": "b",
+      "higher_indices": [],
+      "powers": [
+        8,
+        0,
+        0
+      ],
+      "value": "100029612563/192000000000"
+    },
+    {
+      "group": "coerce",
+      "higher_indices": [],
+      "powers": [
+        0,
+        0,
+        1
+      ],
+      "value": "339045607/100000000"
+    },
+    {
+      "group": "coerce",
+      "higher_indices": [],
+      "powers": [
+        0,
+        0,
+        3
+      ],
+      "value": "-3733269969/1000000000"
+    },
+    {
+      "group": "coerce",
+      "higher_indices": [],
+      "powers": [
+        0,
+        0,
+        5
+      ],
+      "value": "110692069/500000000"
+    },
+    {
+      "group": "coerce",
+      "higher_indices": [],
+      "powers": [
+        0,
+        1,
+        1
+      ],
+      "value": "1516831917/500000000"
+    },
+    {
+      "group": "coerce",
+      "higher_indices": [],
+      "powers": [
+        0,
+        1,
+        3
+      ],
+      "value": "-496768319/500000000"
+    },
+    {
+      "group": "coerce",
+      "higher_indices": [],
+      "powers": [
+        0,
+        2,
+        1
+      ],
+      "value": "-1072838441/1000000000"
+    },
+    {
+      "group": "coerce",
+      "higher_indices": [],
+      "powers": [
+        0,
+        2,
+        3
+      ],
+      "value": "2529878869/1000000000"
+    },
+    {
+      "group": "coerce",
+      "higher_indices": [],
+      "powers": [
+        0,
+        3,
+        1
+      ],
+      "value": "455539113/1000000000"
+    },
+    {
+      "group": "coerce",
+      "higher_indices": [],
+      "powers": [
+        0,
+        4,
+        1
+      ],
+      "value": "-253712997/500000000"
+    },
+    {
+      "group": "coerce",
+      "higher_indices": [],
+      "powers": [
+        1,
+        0,
+        0
+      ],
+      "value": "867459713/125000000"
+    },
+    {
+      "group": "coerce",
+      "higher_indices": [],
+      "powers": [
+        1,
+        0,
+        2
+      ],
+      "value": "-407252497/250000000"
+    },
+    {
+      "group": "coerce",
+      "higher_indices": [],
+      "powers": [
+        1,
+        0,
+        4
+      ],
+      "value": "-176794519/100000000"
+    },
+    {
+      "group": "coerce",
+      "higher_indices": [],
+      "powers": [
+        1,
+        1,
+        0
+      ],
+      "value": "3241574299/1000000000"
+    },
+    {
+      "group": "coerce",
+      "higher_indices": [],
+      "powers": [
+        1,
+        1,
+        2
+      ],
+      "value": "-11231171/250000000"
+    },
+    {
+      "group": "coerce",
+      "higher_indices": [],
+      "powers": [
+        1,
+        2,
+        0
+      ],
+      "value": "208320747/125000000"
+    },
+    {
+      "group": "coerce",
+      "higher_indices": [],
+      "powers": [
+        1,
+        2,
+        2
+      ],
+      "value": "-75519853/40000000"
+    },
+    {
+      "group": "coerce",
+      "higher_indices": [],
+      "powers": [
+        1,
+        3,
+        0
+      ],
+      "value": "-4856770791/1000000000"
+    },
+    {
+      "group": "coerce",
+      "higher_indices": [],
+      "powers": [
+        1,
+        4,
+        0
+      ],
+      "value": "-1226716159/200000000"
+    },
+    {
+      "group": "coerce",
+      "higher_indices": [],
+      "powers": [
+        2,
+        0,
+        1
+      ],
+      "value": "-2654935083/1000000000"
+    },
+    {
+      "group": "coerce",
+      "higher_indices": [],
+      "powers": [
+        2,
+        0,
+        3
+      ],
+      "value": "857639491/200000000"
+    },
+    {
+      "group": "coerce",
+      "higher_indices": [],
+      "powers": [
+        2,
+        1,
+        1
+      ],
+      "value": "5397196959/1000000000"
+    },
+    {
+      "group": "coerce",
+      "higher_indices": [],
+      "powers": [
+        2,
+        2,
+        1
+      ],
+      "value": "44950123/100000000"
+    },
+    {
+      "group": "coerce",
+      "higher_indices": [],
+      "powers": [
+        3,
+        0,
+        0
+      ],
+      "value": "-164105163/40000000"
+    },
+    {
+      "group": "coerce",
+      "higher_indices": [],
+      "powers": [
+        3,
+        0,
+        2
+      ],
+      "value": "2518993091/500000000"
+    },
+    {
+      "group": "coerce",
+      "higher_indices": [],
+      "powers": [
+        3,
+        1,
+        0
+      ],
+      "value": "4573601267/1000000000"
+    },
+    {
+      "group": "coerce",
+      "higher_indices": [],
+      "powers": [
+        3,
+        2,
+        0
+      ],
+      "value": "6602336671/500000000"
+    },
+    {
+      "group": "coerce",
+      "higher_indices": [],
+      "powers": [
+        4,
+        0,
+        1
+      ],
+      "value": "-648182913/1000000000"
+    },
+    {
+      "group": "coerce",
+      "higher_indices": [],
+      "powers": [
+        5,
+        0,
+        0
+      ],
+      "value": "67225553/500000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        0,
+        0,
+        3
+      ],
+      "value": "-28009993207/1000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        0,
+        0,
+        5
+      ],
+      "value": "6797399411/200000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        0,
+        0,
+        7
+      ],
+      "value": "-7062145373/1000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        0,
+        1,
+        3
+      ],
+      "value": "2681159831/50000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        0,
+        1,
+        5
+      ],
+      "value": "-36192372187/1000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        0,
+        1,
+        7
+      ],
+      "value": "8337333233/1000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        0,
+        2,
+        3
+      ],
+      "value": "-73751931269/1000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        0,
+        2,
+        5
+      ],
+      "value": "-1108496747/200000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        0,
+        3,
+        3
+      ],
+      "value": "3203951703/62500000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        0,
+        3,
+        5
+      ],
+      "value": "177008861/500000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        0,
+        4,
+        1
+      ],
+      "value": "-1300384963319/6000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        0,
+        4,
+        3
+      ],
+      "value": "28478312931/1000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        0,
+        5,
+        3
+      ],
+      "value": "6232318931/1000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        1,
+        0,
+        2
+      ],
+      "value": "-23629770197/1000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        1,
+        0,
+        4
+      ],
+      "value": "39496431981/500000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        1,
+        0,
+        6
+      ],
+      "value": "-16497247349/500000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        1,
+        1,
+        2
+      ],
+      "value": "12502934723/1000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        1,
+        1,
+        4
+      ],
+      "value": "-175117273/125000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        1,
+        1,
+        6
+      ],
+      "value": "820929/500000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        1,
+        2,
+        2
+      ],
+      "value": "657434871127/2000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        1,
+        3,
+        2
+      ],
+      "value": "168145063943/1000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        1,
+        3,
+        4
+      ],
+      "value": "-24874419/50000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        1,
+        4,
+        2
+      ],
+      "value": "-18912505009/1000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        2,
+        0,
+        3
+      ],
+      "value": "46467772897/500000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        2,
+        0,
+        5
+      ],
+      "value": "-22225967929/500000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        2,
+        1,
+        3
+      ],
+      "value": "826601223/5000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        2,
+        1,
+        5
+      ],
+      "value": "-1871361879/1000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        2,
+        2,
+        3
+      ],
+      "value": "-70186821071/1000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        2,
+        3,
+        1
+      ],
+      "value": "100029612563/375000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        2,
+        3,
+        3
+      ],
+      "value": "-3040142357/1000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        3,
+        0,
+        2
+      ],
+      "value": "2731850797/50000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        3,
+        0,
+        4
+      ],
+      "value": "84074508697/1000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        3,
+        1,
+        2
+      ],
+      "value": "-9946066587/80000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        3,
+        1,
+        4
+      ],
+      "value": "15799134349/1000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        3,
+        2,
+        2
+      ],
+      "value": "-50385144159/1000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        3,
+        3,
+        2
+      ],
+      "value": "-3684229/1000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        4,
+        0,
+        3
+      ],
+      "value": "58098356863/1000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        4,
+        1,
+        3
+      ],
+      "value": "9529696867/1000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        4,
+        2,
+        1
+      ],
+      "value": "-300088837689/4000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        5,
+        0,
+        2
+      ],
+      "value": "1155671859229/8000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        5,
+        1,
+        2
+      ],
+      "value": "-1093473/500000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        6,
+        1,
+        1
+      ],
+      "value": "-100029612563/6000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        8,
+        0,
+        1
+      ],
+      "value": "700207287941/96000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        1
+      ],
+      "powers": [
+        0,
+        0,
+        3
+      ],
+      "value": "4209825617/1000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        1
+      ],
+      "powers": [
+        0,
+        0,
+        5
+      ],
+      "value": "-461257029/1000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        1
+      ],
+      "powers": [
+        0,
+        1,
+        1
+      ],
+      "value": "88585497/250000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        1
+      ],
+      "powers": [
+        0,
+        1,
+        3
+      ],
+      "value": "-1014413987/500000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        1
+      ],
+      "powers": [
+        0,
+        1,
+        5
+      ],
+      "value": "-608747539/1000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        1
+      ],
+      "powers": [
+        0,
+        2,
+        1
+      ],
+      "value": "78217167119/1000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        1
+      ],
+      "powers": [
+        0,
+        2,
+        3
+      ],
+      "value": "-27016273/40000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        1
+      ],
+      "powers": [
+        0,
+        3,
+        1
+      ],
+      "value": "2013434981/1000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        1
+      ],
+      "powers": [
+        0,
+        3,
+        3
+      ],
+      "value": "2659968123/1000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        1
+      ],
+      "powers": [
+        0,
+        4,
+        1
+      ],
+      "value": "-1009126411/1000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        1
+      ],
+      "powers": [
+        0,
+        5,
+        1
+      ],
+      "value": "412124347/1000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        1
+      ],
+      "powers": [
+        1,
+        0,
+        2
+      ],
+      "value": "3517454091/125000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        1
+      ],
+      "powers": [
+        1,
+        0,
+        4
+      ],
+      "value": "-4361814891/250000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        1
+      ],
+      "powers": [
+        1,
+        1,
+        2
+      ],
+      "value": "8575823433/500000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        1
+      ],
+      "powers": [
+        1,
+        2,
+        2
+      ],
+      "value": "-15875010301/1000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        1
+      ],
+      "powers": [
+        1,
+        2,
+        4
+      ],
+      "value": "-9946177/1000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        1
+      ],
+      "powers": [
+        1,
+        3,
+        0
+      ],
+      "value": "-100029612563/600000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        1
+      ],
+      "powers": [
+        1,
+        3,
+        2
+      ],
+      "value": "-3553561209/1000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        1
+      ],
+      "powers": [
+        1,
+        3,
+        4
+      ],
+      "value": "-96746043/62500000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        1
+      ],
+      "powers": [
+        2,
+        0,
+        1
+      ],
+      "value": "2511940143/250000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        1
+      ],
+      "powers": [
+        2,
+        0,
+        3
+      ],
+      "value": "155135587/4000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        1
+      ],
+      "powers": [
+        2,
+        0,
+        5
+      ],
+      "value": "-26763569/200000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        1
+      ],
+      "powers": [
+        2,
+        1,
+        1
+      ],
+      "value": "8488154571/250000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        1
+      ],
+      "powers": [
+        2,
+        1,
+        3
+      ],
+      "value": "-1014793943/40000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        1
+      ],
+      "powers": [
+        2,
+        1,
+        5
+      ],
+      "value": "204496807/125000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        1
+      ],
+      "powers": [
+        2,
+        2,
+        1
+      ],
+      "value": "-7713215163/100000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        1
+      ],
+      "powers": [
+        2,
+        2,
+        3
+      ],
+      "value": "1300608323/500000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        1
+      ],
+      "powers": [
+        2,
+        3,
+        1
+      ],
+      "value": "22237925561/1000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        1
+      ],
+      "powers": [
+        3,
+        0,
+        2
+      ],
+      "value": "22408989983/1000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        1
+      ],
+      "powers": [
+        3,
+        1,
+        2
+      ],
+      "value": "-6494421459/100000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        1
+      ],
+      "powers": [
+        3,
+        2,
+        0
+      ],
+      "value": "100029612563/400000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        1
+      ],
+      "powers": [
+        4,
+        0,
+        1
+      ],
+      "value": "17694407499/250000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        1
+      ],
+      "powers": [
+        4,
+        0,
+        3
+      ],
+      "value": "-2696279567/1000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        1
+      ],
+      "powers": [
+        4,
+        1,
+        1
+      ],
+      "value": "-31295435927/500000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        1
+      ],
+      "powers": [
+        5,
+        0,
+        2
+      ],
+      "value": "-3073059089/1000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        1
+      ],
+      "powers": [
+        5,
+        1,
+        0
+      ],
+      "value": "-100029612563/800000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        1
+      ],
+      "powers": [
+        7,
+        0,
+        0
+      ],
+      "value": "100029612563/4800000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        2
+      ],
+      "powers": [
+        0,
+        0,
+        2
+      ],
+      "value": "11598375611/2000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        2
+      ],
+      "powers": [
+        0,
+        3,
+        0
+      ],
+      "value": "-100029612563/3000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        2
+      ],
+      "powers": [
+        1,
+        0,
+        1
+      ],
+      "value": "-88585497/250000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        2
+      ],
+      "powers": [
+        1,
+        0,
+        3
+      ],
+      "value": "263900131/125000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        2
+      ],
+      "powers": [
+        1,
+        0,
+        5
+      ],
+      "value": "608747539/1000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        2
+      ],
+      "powers": [
+        1,
+        1,
+        1
+      ],
+      "value": "5453111361/250000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        2
+      ],
+      "powers": [
+        1,
+        1,
+        3
+      ],
+      "value": "-40731941/25000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        2
+      ],
+      "powers": [
+        1,
+        2,
+        1
+      ],
+      "value": "-2013434981/1000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        2
+      ],
+      "powers": [
+        1,
+        2,
+        3
+      ],
+      "value": "-2084860517/1000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        2
+      ],
+      "powers": [
+        1,
+        3,
+        1
+      ],
+      "value": "1009126411/1000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        2
+      ],
+      "powers": [
+        1,
+        4,
+        1
+      ],
+      "value": "-412124347/1000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        2
+      ],
+      "powers": [
+        2,
+        0,
+        2
+      ],
+      "value": "226951723/200000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        2
+      ],
+      "powers": [
+        2,
+        0,
+        4
+      ],
+      "value": "-2168773041/1000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        2
+      ],
+      "powers": [
+        2,
+        0,
+        6
+      ],
+      "value": "-85292357/1000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        2
+      ],
+      "powers": [
+        2,
+        1,
+        2
+      ],
+      "value": "-5953875281/500000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        2
+      ],
+      "powers": [
+        2,
+        1,
+        4
+      ],
+      "value": "-319273683/250000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        2
+      ],
+      "powers": [
+        2,
+        2,
+        0
+      ],
+      "value": "100029612563/2000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        2
+      ],
+      "powers": [
+        2,
+        2,
+        2
+      ],
+      "value": "-1850113697/1000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        2
+      ],
+      "powers": [
+        2,
+        4,
+        2
+      ],
+      "value": "1412949137/1000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        2
+      ],
+      "powers": [
+        3,
+        0,
+        1
+      ],
+      "value": "-8638384801/1000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        2
+      ],
+      "powers": [
+        3,
+        0,
+        3
+      ],
+      "value": "-205351799/200000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        2
+      ],
+      "powers": [
+        3,
+        0,
+        5
+      ],
+      "value": "-252776251/250000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        2
+      ],
+      "powers": [
+        3,
+        1,
+        1
+      ],
+      "value": "-513927269/40000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        2
+      ],
+      "powers": [
+        3,
+        1,
+        3
+      ],
+      "value": "-31942929/1000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        2
+      ],
+      "powers": [
+        3,
+        2,
+        1
+      ],
+      "value": "-968240459/125000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        2
+      ],
+      "powers": [
+        3,
+        4,
+        1
+      ],
+      "value": "232810289/250000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        2
+      ],
+      "powers": [
+        4,
+        0,
+        2
+      ],
+      "value": "835334479/1000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        2
+      ],
+      "powers": [
+        4,
+        0,
+        4
+      ],
+      "value": "164873977/1000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        2
+      ],
+      "powers": [
+        4,
+        1,
+        0
+      ],
+      "value": "-100029612563/4000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        2
+      ],
+      "powers": [
+        4,
+        2,
+        2
+      ],
+      "value": "1068623599/1000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        2
+      ],
+      "powers": [
+        5,
+        0,
+        1
+      ],
+      "value": "-751139187/500000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        2
+      ],
+      "powers": [
+        5,
+        0,
+        3
+      ],
+      "value": "92249843/1000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        2
+      ],
+      "powers": [
+        5,
+        1,
+        1
+      ],
+      "value": "1403500091/1000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        2
+      ],
+      "powers": [
+        6,
+        0,
+        0
+      ],
+      "value": "100029612563/24000000000"
+    },
+    {
+      "group": "f",
+      "higher_indices": [
+        2
+      ],
+      "powers": [
+        6,
+        0,
+        2
+      ],
+      "value": "-79830323/1000000000"
+    },
+    {
+      "group": "fplus",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        0,
+        2,
+        1
+      ],
+      "value": "3904607593/62500000"
+    },
+    {
+      "group": "fplus",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        0,
+        3,
+        1
+      ],
+      "value": "137919772421/1000000000"
+    },
+    {
+      "group": "fplus",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        0,
+        4,
+        1
+      ],
+      "value": "-2836617/62500000"
+    },
+    {
+      "group": "fplus",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        0,
+        5,
+        1
+      ],
+      "value": "19576315213/500000000"
+    },
+    {
+      "group": "fplus",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        0,
+        6,
+        1
+      ],
+      "value": "14113633673/500000000"
+    },
+    {
+      "group": "fplus",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        0,
+        7,
+        1
+      ],
+      "value": "18818307/1000000000"
+    },
+    {
+      "group": "fplus",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        1,
+        2,
+        0
+      ],
+      "value": "73641549249/1000000000"
+    },
+    {
+      "group": "fplus",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        1,
+        3,
+        0
+      ],
+      "value": "-26717123353/1000000000"
+    },
+    {
+      "group": "fplus",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        1,
+        4,
+        0
+      ],
+      "value": "108982904513/1000000000"
+    },
+    {
+      "group": "fplus",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        1,
+        5,
+        0
+      ],
+      "value": "48496220059/1000000000"
+    },
+    {
+      "group": "fplus",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        1,
+        7,
+        0
+      ],
+      "value": "75057747681/1000000000"
+    },
+    {
+      "group": "fplus",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        2,
+        2,
+        1
+      ],
+      "value": "13848000719/125000000"
+    },
+    {
+      "group": "fplus",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        2,
+        3,
+        1
+      ],
+      "value": "-3357089213/1000000000"
+    },
+    {
+      "group": "fplus",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        2,
+        4,
+        1
+      ],
+      "value": "-5242293581/1000000000"
+    },
+    {
+      "group": "fplus",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        3,
+        2,
+        0
+      ],
+      "value": "-70834177391/1000000000"
+    },
+    {
+      "group": "fplus",
+      "higher_indices": [
+        0
+      ],
+      "powers": [
+        3,
+        3,
+        0
+      ],
+      "value": "135014085199/1000000000"
+    },
+    {
+      "group": "fplus",
+      "higher_indices": [
+        1
+      ],
+      "powers": [
+        1,
+        2,
+        0
+      ],
+      "value": "2469956201/100000000"
+    },
+    {
+      "group": "fplus",
+      "higher_indices": [
+        1
+      ],
+      "powers": [
+        1,
+        3,
+        0
+      ],
+      "value": "16163621353/250000000"
+    },
+    {
+      "group": "fplus",
+      "higher_indices": [
+        1
+      ],
+      "powers": [
+        1,
+        4,
+        0
+      ],
+      "value": "-88048899981/1000000000"
+    },
+    {
+      "group": "fplus",
+      "higher_indices": [
+        1
+      ],
+      "powers": [
+        1,
+        5,
+        0
+      ],
+      "value": "306500781/500000000"
+    },
+    {
+      "group": "fplus",
+      "higher_indices": [
+        1
+      ],
+      "powers": [
+        3,
+        2,
+        0
+      ],
+      "value": "-5049721431/1000000000"
+    },
+    {
+      "group": "fplus",
+      "higher_indices": [
+        1
+      ],
+      "powers": [
+        3,
+        3,
+        0
+      ],
+      "value": "-47062104239/1000000000"
+    },
+    {
+      "group": "fplus",
+      "higher_indices": [
+        2
+      ],
+      "powers": [
+        2,
+        2,
+        0
+      ],
+      "value": "331175531/31250000"
+    },
+    {
+      "group": "fplus",
+      "higher_indices": [
+        2
+      ],
+      "powers": [
+        2,
+        3,
+        0
+      ],
+      "value": "6282010693/1000000000"
+    },
+    {
+      "group": "fplus",
+      "higher_indices": [
+        2
+      ],
+      "powers": [
+        2,
+        4,
+        0
+      ],
+      "value": "-3886400221/500000000"
+    },
+    {
+      "group": "fplus",
+      "higher_indices": [
+        2
+      ],
+      "powers": [
+        2,
+        5,
+        0
+      ],
+      "value": "-1227324097/250000000"
+    },
+    {
+      "group": "fplus",
+      "higher_indices": [
+        2
+      ],
+      "powers": [
+        2,
+        6,
+        0
+      ],
+      "value": "15906279/500000000"
+    },
+    {
+      "group": "fplus",
+      "higher_indices": [
+        2
+      ],
+      "powers": [
+        4,
+        2,
+        0
+      ],
+      "value": "-13109661269/1000000000"
+    },
+    {
+      "group": "fplus",
+      "higher_indices": [
+        2
+      ],
+      "powers": [
+        4,
+        4,
+        0
+      ],
+      "value": "659427353/500000000"
+    },
+    {
+      "group": "fplus",
+      "higher_indices": [
+        2
+      ],
+      "powers": [
+        6,
+        2,
+        0
+      ],
+      "value": "724501817/1000000000"
+    },
+    {
+      "group": "q",
+      "higher_indices": [
+        1,
+        1
+      ],
+      "powers": [
+        1,
+        1,
+        0
+      ],
+      "value": "-8689895939/1000000000"
+    },
+    {
+      "group": "q",
+      "higher_indices": [
+        1,
+        1
+      ],
+      "powers": [
+        3,
+        0,
+        0
+      ],
+      "value": "22134840049/1000000000"
+    },
+    {
+      "group": "q",
+      "higher_indices": [
+        1,
+        2
+      ],
+      "powers": [
+        0,
+        1,
+        0
+      ],
+      "value": "401624389/1000000000"
+    },
+    {
+      "group": "q",
+      "higher_indices": [
+        1,
+        2
+      ],
+      "powers": [
+        2,
+        0,
+        0
+      ],
+      "value": "-95807879/62500000"
+    },
+    {
+      "group": "q",
+      "higher_indices": [
+        2,
+        2
+      ],
+      "powers": [
+        1,
+        0,
+        0
+      ],
+      "value": "-401624389/1000000000"
+    }
+  ]
+}
