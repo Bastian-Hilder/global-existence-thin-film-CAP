@@ -16,7 +16,7 @@ The repository contains three top-level Python scripts:
 **Note:** The main verification files "verify_polynomial.py" and "verify_angular.py" are fully independent. Therefore, some methods are contained in both.
 
 In addition, the data of the entropy families as described in the preprint are contained in entropy_data.
-Their structure is outlined in "DATA_STRUCT.md".
+Their structure is outlined in "DATA_STRUCTURE.md".
 
 We now discuss the verification code in a bit more detail.
 
